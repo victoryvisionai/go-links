@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>Equitable Capital Advisors</title>
+<style>body{font-family:Georgia,serif;color:#1a2b45;display:flex;align-items:center;justify-content:center;min-height:90vh;margin:0}p{font-size:16px}</style>
+</head><body><p id="m">Opening your link&hellip;</p>
+<script>
+(function(){
+  var m = location.pathname.match(/^\/l\/([A-Za-z0-9]{6,16})\/?$/);
+  var home = 'https://www.equitablecapitaladvisors.com/';
+  if (!m) { location.replace(home); return; }
+  var done = false;
+  function go(u){ if (done) return; done = true; location.replace(u || home); }
+  setTimeout(function(){ go(home); }, 4000);
+  fetch('https://nyyvsdkumxvuwimmucdb.supabase.co/functions/v1/l?c=' + m[1], { cache: 'no-store' })
+    .then(function(r){ return r.json(); })
+    .then(function(j){ go(j && j.url); })
+    .catch(function(){ go(home); });
+})();
+</script>
+<noscript><p><a href="https://www.equitablecapitaladvisors.com/">Continue to Equitable Capital Advisors</a></p></noscript>
+</body></html>
